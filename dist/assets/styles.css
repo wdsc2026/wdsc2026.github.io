@@ -376,3 +376,8 @@ body.page-home { background: var(--paper); }
   .deadline-notice strong, .deadline-notice .deadline-previous { color: #000; }
   .section { padding: 28px 0; }
 }
+
+/* Closed mobile navigation must not receive keyboard focus. */
+@media (max-width: 820px) {
+  .site-nav:not(.is-open) { visibility: hidden; }
+}

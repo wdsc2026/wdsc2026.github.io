@@ -23,7 +23,10 @@
     });
     nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeNav));
     document.addEventListener('keydown', event => {
-      if (event.key === 'Escape') closeNav();
+      if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+        closeNav();
+        navToggle.focus();
+      }
     });
     window.addEventListener('resize', () => {
       if (window.innerWidth > 820) closeNav();
