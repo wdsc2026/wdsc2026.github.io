@@ -34,3 +34,5 @@
 @media(max-width:820px){.site-nav{overflow-y:auto;justify-content:flex-start;padding-top:96px;}.event-section{padding:38px 0;}.page-home .minimal-intro{min-height:0;padding-top:120px;padding-bottom:44px;}.page-program .page-hero,.page-attend .page-hero,.page-speakers .page-hero{min-height:0;padding:115px 0 38px;}.page-program .section-schedule{padding-top:32px;}}
 @media(max-width:600px){.event-table td,.event-table th{padding:.55rem .35rem;}.event-actions{gap:8px;}.event-actions a:not(.button){padding:8px 10px;}.event-section{padding:32px 0;}}
 @media print{.event-actions,.skip-link{display:none!important;}.event-section{padding:.3rem 0;}.event-table th,.event-table td{padding:.2rem .4rem;}.event-table tr{break-inside:avoid;}.event-map{max-width:600px;}.page-home .minimal-intro,.page-program .page-hero,.page-attend .page-hero,.page-speakers .page-hero{background:#fff!important;color:#000!important;min-height:0;padding:20px 0;}.event-at-a-glance p,.page-program .page-date,.page-attend .page-date,.page-speakers .page-date{color:#000!important;}}
+
+#timetable, .section-schedule [id] { scroll-margin-top: 88px; }

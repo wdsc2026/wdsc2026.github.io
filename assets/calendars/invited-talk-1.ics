@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WDSC 2026//Program//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261207-invited-talk-1@wdsc2026.github.io
+DTSTAMP:20261206T192304Z
+DTSTART:20261207T011000Z
+DTEND:20261207T015000Z
+SUMMARY:WDSC 2026: Functional Encryption for Multiple Users\, with Public I
+ nputs and Strong Security
+LOCATION:Room DE307\, 3/F\, Wing DE\, PolyU Main Campus\, Hong Kong
+URL:https://wdsc2026.github.io/program.html#invited-talk-1
+END:VEVENT
+END:VCALENDAR

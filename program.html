@@ -49,6 +49,7 @@
       <p class="eyebrow"><span></span> WDSC 2026</p>
       <h1>Program</h1>
       <p class="page-date">Monday, 7 December 2026 · Room DE307 · 3/F, Wing DE · PolyU Main Campus · HKT (UTC+8)</p>
+      <p class="page-date"><a href="#timetable">Jump to timetable</a></p>
     </div>
   </div>
 </section>
@@ -58,9 +59,9 @@
     <div class="section-intro event-program-intro"><h2>Workshop program</h2><p>Registration begins at <strong>08:30</strong>. The technical program runs from <strong>09:00 to 13:00</strong>, with three invited talks, six lightning talks and a moderated discussion. Expand the invited talks to see their abstracts. All times are HKT (UTC+8).</p><p>Invited talks have 35 minutes for presentation and five minutes for Q&amp;A; lightning talks have ten minutes with no separate Q&amp;A session.</p><p><strong>Session chairs:</strong> Yingfei Yan (invited talk 1); Sherman S. M. Chow (invited talk 2); Shang Gao (invited talk 3 and lightning talks).</p><p><a href="attend.html#catering">Shared coffee breaks and lunch</a> · <a href="speakers.html">Speaker information</a> · <a href="people.html#program-committee">Program Committee</a></p></div>
     <section class="section-intro event-program-intro" id="research-themes" aria-labelledby="research-themes-title">
       <h3 id="research-themes-title">Research Themes and Practical Connections</h3>
-      <p>How can parties collaborate without concentrating trust, compromising privacy, or sacrificing verifiability? Multi-user functional encryption controls what can be learned from encrypted data, while asynchronous threshold fully homomorphic encryption distributes decryption across parties. Anonymous tokens support private participation, conditional mechanisms such as dead man's switches enable event-dependent actions, and succinct proofs support efficient verification, including of encrypted computation. With speakers from institutions in Asia, Europe, and North America, the program connects these research questions to privacy-preserving smart contracts, AI-based proof of useful work for blockchain security, and multisignature governance wallets.</p>
+      <p>How can parties collaborate without concentrating trust, compromising privacy, or sacrificing verifiability? The talks address this question through functional encryption, threshold FHE, anonymous tokens, conditional cryptographic mechanisms, and succinct proofs. Applications include private smart contracts, AI-based proof of useful work, and multisignature wallets.</p>
     </section>
-    <div class="schedule-table schedule-simple">
+    <div class="schedule-table schedule-simple" id="timetable">
       <div class="schedule-row schedule-head"><div>Time (HKT)</div><div>Session</div></div>
       <div class="schedule-row"><time datetime="2026-12-07T09:00:00+08:00">09:00–09:10</time><div><strong>Opening remarks</strong> &middot; Sherman S. M. Chow</div></div>
       <details class="schedule-details" id="invited-talk-1">
@@ -69,6 +70,7 @@
           <span class="talk-info">
             <strong class="schedule-toggle">Invited talk 1: Functional Encryption for Multiple Users, with Public Inputs and Strong Security</strong>
             <span class="talk-credit"><b>Speaker</b> <a href="#speaker-ky-nguyen">Ky Nguyen</a> · Sorbonne Université</span>
+            <a class="talk-material" href="assets/calendars/invited-talk-1.ics" aria-label="Add to calendar: Functional Encryption for Multiple Users, with Public Inputs and Strong Security">Calendar</a>
           </span>
         </summary>
         <div class="invited-talk-content">
@@ -84,6 +86,7 @@
           <span class="talk-info">
             <strong class="schedule-toggle">Invited talk 2: Tulva: Practical Asynchronous Threshold FHE</strong>
             <span class="talk-credit"><b>Speaker</b> <a href="#speaker-russell-lai">Russell W. F. Lai</a> · Aalto University</span>
+            <a class="talk-material" href="assets/calendars/invited-talk-2.ics" aria-label="Add to calendar: Tulva: Practical Asynchronous Threshold FHE">Calendar</a>
           </span>
         </summary>
         <div class="invited-talk-content">
@@ -98,6 +101,7 @@
           <span class="talk-info">
             <strong class="schedule-toggle">Invited talk 3: The AI Money, The Endgame: Introduction to Pearl Blockchain</strong>
             <span class="talk-credit"><b>Speaker</b> <a href="#speaker-youlong-ding">Youlong Ding</a> · Hebrew University of Jerusalem</span>
+            <a class="talk-material" href="assets/calendars/invited-talk-3.ics" aria-label="Add to calendar: The AI Money, The Endgame: Introduction to Pearl Blockchain">Calendar</a>
           </span>
         </summary>
         <div class="invited-talk-content">
@@ -110,57 +114,63 @@
           <strong class="schedule-toggle">Lightning talks</strong>
         </summary>
         <ol role="list">
-          <li class="schedule-row">
+          <li class="schedule-row" id="anonymous-tokens">
             <span class="talk-time"><time datetime="2026-12-07T11:40:00+08:00">11:40</time>–<time datetime="2026-12-07T11:50:00+08:00">11:50</time></span>
             <div class="talk-info">
               <h3>Strongly Unlinkable Policy-based Anonymous Tokens With Hidden Metadata Bit</h3>
               <p class="talk-credit"><b>Authors</b> Dennis Faut and Andy Rupp</p>
               <p class="talk-credit"><b>Speaker</b> Dennis Faut</p>
               <a class="talk-material" href="presentations/strongly-unlinkable-policy-based-anonymous-tokens.html" aria-label="Abstract for Strongly Unlinkable Policy-based Anonymous Tokens With Hidden Metadata Bit" target="_blank" rel="noopener noreferrer"><img src="assets/document.svg" alt="" width="16" height="16"> Abstract</a>
+              <a class="talk-material" href="assets/calendars/anonymous-tokens.ics" aria-label="Add to calendar: Strongly Unlinkable Policy-based Anonymous Tokens With Hidden Metadata Bit">Calendar</a>
             </div>
           </li>
-          <li class="schedule-row">
+          <li class="schedule-row" id="dead-mans-switch">
             <span class="talk-time"><time datetime="2026-12-07T11:50:00+08:00">11:50</time>–<time datetime="2026-12-07T12:00:00+08:00">12:00</time></span>
             <div class="talk-info">
               <h3>Dead Man's Switch Cryptography</h3>
               <p class="talk-credit"><b>Authors</b> Shalini Banerjee, Andrey Bozhko, Raphael Heitjohann, and Andy Rupp</p>
               <p class="talk-credit"><b>Speaker</b> Shalini Banerjee · KASTEL SRL, Karlsruhe Institute of Technology</p>
               <a class="talk-material" href="presentations/Dead%20Man%27s%20Switch%20Cryptography.pdf" aria-label="Abstract for Dead Man's Switch Cryptography" target="_blank" rel="noopener noreferrer"><img src="assets/document.svg" alt="" width="16" height="16"> Abstract</a>
+              <a class="talk-material" href="assets/calendars/dead-mans-switch.ics" aria-label="Add to calendar: Dead Man&#x27;s Switch Cryptography">Calendar</a>
             </div>
           </li>
-          <li class="schedule-row">
+          <li class="schedule-row" id="streaming-provers">
             <span class="talk-time"><time datetime="2026-12-07T12:00:00+08:00">12:00</time>–<time datetime="2026-12-07T12:10:00+08:00">12:10</time></span>
             <div class="talk-info">
               <h3>Read-Write Streaming Provers for Lattice-Based SNARKs</h3>
               <p class="talk-credit"><b>Authors</b> Zihan Yu and Katerina Sotiraki</p>
               <p class="talk-credit"><b>Speaker</b> Zihan Yu · Yale University</p>
               <a class="talk-material" href="presentations/Read-Write%20Streaming%20Provers%20for%20Lattice-Based%20SNARKs.pdf" aria-label="Abstract for Read-Write Streaming Provers for Lattice-Based SNARKs" target="_blank" rel="noopener noreferrer"><img src="assets/document.svg" alt="" width="16" height="16"> Abstract</a>
+              <a class="talk-material" href="assets/calendars/streaming-provers.ics" aria-label="Add to calendar: Read-Write Streaming Provers for Lattice-Based SNARKs">Calendar</a>
             </div>
           </li>
-          <li class="schedule-row">
+          <li class="schedule-row" id="recursive-proofs">
             <span class="talk-time"><time datetime="2026-12-07T12:10:00+08:00">12:10</time>–<time datetime="2026-12-07T12:20:00+08:00">12:20</time></span>
             <div class="talk-info">
               <h3>Deferred Relation Authentication in Recursive Proofs</h3>
               <p class="talk-credit"><b>Authors</b> Jinwei Zhu, Yingxin Li, and Yixin Chen</p>
               <p class="talk-credit"><b>Speaker</b> Jinwei Zhu · East China Normal University</p>
               <a class="talk-material" href="presentations/Deferred%20Relation%20Authentication%20in%20Recursive%20Proofs.pdf" aria-label="Abstract for Deferred Relation Authentication in Recursive Proofs" target="_blank" rel="noopener noreferrer"><img src="assets/document.svg" alt="" width="16" height="16"> Abstract</a>
+              <a class="talk-material" href="assets/calendars/recursive-proofs.ics" aria-label="Add to calendar: Deferred Relation Authentication in Recursive Proofs">Calendar</a>
             </div>
           </li>
-          <li class="schedule-row">
+          <li class="schedule-row" id="encore">
             <span class="talk-time"><time datetime="2026-12-07T12:20:00+08:00">12:20</time>–<time datetime="2026-12-07T12:30:00+08:00">12:30</time></span>
             <div class="talk-info">
               <h3>Encore: Aggregatable FHE-over-SNARK with Constant Proof Size</h3>
               <p class="talk-credit"><b>Authors</b> Katerina Sotiraki, Yunhao Wang, and Fan Zhang</p>
               <p class="talk-credit"><b>Speaker</b> Yunhao Wang · Yale University, IC3</p>
               <a class="talk-material" href="presentations/Encore%20Aggregatable%20FHE-over-SNARK%20with%20Constant%20Proof%20Size.pdf" aria-label="Abstract for Encore: Aggregatable FHE-over-SNARK with Constant Proof Size" target="_blank" rel="noopener noreferrer"><img src="assets/document.svg" alt="" width="16" height="16"> Abstract</a>
+              <a class="talk-material" href="assets/calendars/encore.ics" aria-label="Add to calendar: Encore: Aggregatable FHE-over-SNARK with Constant Proof Size">Calendar</a>
             </div>
           </li>
-          <li class="schedule-row">
+          <li class="schedule-row" id="governance-wallet">
             <span class="talk-time"><time datetime="2026-12-07T12:30:00+08:00">12:30</time>–<time datetime="2026-12-07T12:40:00+08:00">12:40</time></span>
             <div class="talk-info">
               <h3>Zero-Knowledge Proof Based Multi-Signature Governance Wallet</h3>
               <p class="talk-credit"><b>Speaker</b> shy</p>
               <a class="talk-material" href="presentations/Zero-Knowledge%20Proof%20Based%20Multi-Signature%20Governance%20Wallet.pdf" aria-label="Slides for Zero-Knowledge Proof Based Multi-Signature Governance Wallet" target="_blank" rel="noopener noreferrer"><img src="assets/document.svg" alt="" width="16" height="16"> Slides</a>
+              <a class="talk-material" href="assets/calendars/governance-wallet.ics" aria-label="Add to calendar: Zero-Knowledge Proof Based Multi-Signature Governance Wallet">Calendar</a>
             </div>
           </li>
         </ol>
@@ -178,7 +188,7 @@
     <p><strong>14:00–14:45 — IT-WORKS: Information-Theoretic Security With One Reusable Key</strong></p>
     <p>Prof. Yevgeniy Dodis<br>New York University · IACR Fellow</p>
     <p><strong>Venue:</strong> Room DE307, 3/F, Wing DE, PolyU Main Campus</p>
-    <p><a href="assets/seminars/2026-12-07-dodis.png" target="_blank" rel="noopener noreferrer">Seminar poster</a></p>
+    <p><a href="assets/seminars/2026-12-07-dodis.png" target="_blank" rel="noopener noreferrer">Seminar poster</a> · <a class="talk-material" href="assets/calendars/post-workshop-seminar.ics" aria-label="Add to calendar: IT-WORKS: Information-Theoretic Security With One Reusable Key">Calendar</a></p>
   </div>
 </section>
 <section class="section" id="invited-speakers" aria-labelledby="invited-speakers-title">

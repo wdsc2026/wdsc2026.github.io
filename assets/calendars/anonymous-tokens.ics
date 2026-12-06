@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WDSC 2026//Program//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261207-anonymous-tokens@wdsc2026.github.io
+DTSTAMP:20261206T192304Z
+DTSTART:20261207T034000Z
+DTEND:20261207T035000Z
+SUMMARY:WDSC 2026: Strongly Unlinkable Policy-based Anonymous Tokens With H
+ idden Metadata Bit
+LOCATION:Room DE307\, 3/F\, Wing DE\, PolyU Main Campus\, Hong Kong
+URL:https://wdsc2026.github.io/program.html#anonymous-tokens
+END:VEVENT
+END:VCALENDAR
