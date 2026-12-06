@@ -86,6 +86,16 @@
     .closing { margin-top:23px; font-size:25px; font-weight:650; color:var(--green); }
     .reveal .progress { color:var(--green); height:4px; }
     .reveal .slide-number { color:var(--muted); background:transparent; font-size:13px; }
+    /* Scope and program connections consolidated on a single slide. */
+    .scope h2 { margin-bottom:20px; }
+    .scope .question { font-size:30px; margin-bottom:12px; padding:13px 20px; }
+    .scope .label { margin-bottom:9px; }
+    .scope .lens { padding:12px 16px; }
+    .scope .lens h3 { font-size:24px; margin-bottom:8px; }
+    .scope .lens p { font-size:21px; line-height:1.25; }
+    .scope .lens p.examples { border-top:1px solid var(--line); margin-top:10px; padding-top:9px; font-size:20px; color:var(--green); line-height:1.22; }
+    .scope-line { font-size:21px; line-height:1.28; margin-top:12px; }
+    .scope-line strong { color:var(--dark); }
     /* Static fallback: the deck remains readable/printable if the CDN is unavailable. */
     html:not(.reveal-ready) .reveal,html:not(.reveal-ready) .reveal .slides { position:static; width:auto; height:auto; margin:0; padding:0; transform:none; overflow:visible; }
     html:not(.reveal-ready) .reveal .slides > section { position:relative; display:block; visibility:visible; opacity:1; width:1280px; max-width:none; height:720px; margin:20px auto; }
@@ -103,27 +113,27 @@
         <p class="subtitle">An affiliated workshop of ASIACRYPT 2026</p>
         <div class="rule"></div>
         <div class="details"><strong>December 7, 2026</strong><br>The Hong Kong Polytechnic University<br>Room DE307, Wing DE</div>
-        <div class="presenter">Yingfei Yan · On behalf of the WDSC 2026 organizers</div>
+        <div class="presenter">Sherman S. M. Chow · Shang Gao · Harry W. H. Wong · Yingfei Yan</div>
         <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
       </div>
-      <aside class="notes"><p><strong>30 seconds.</strong> Thank Sherman for the welcome, and welcome everyone to PolyU. Briefly introduce the workshop motivation, technical program and practical arrangements.</p></aside>
+      <aside class="notes"><p><strong>30 seconds.</strong> Welcome everyone to WDSC 2026 and PolyU. Briefly introduce the workshop motivation, technical program and practical arrangements.</p></aside>
     </section>
     <section>
-      <div class="shell">
+      <div class="shell scope">
         <div class="eyebrow">Workshop motivation</div>
         <h2>Motivation and Research Scope</h2>
         <div class="callout question">How can parties collaborate without concentrating trust, compromising privacy, or sacrificing verifiability?</div>
         <div class="label">Three complementary research lenses</div>
         <div class="lenses">
-          <div class="lens"><h3>Control and<br>authorization</h3><p>Who may act for a group or authorize computation?</p></div>
-          <div class="lens"><h3>Private participation<br>and authentication</h3><p>How can parties prove eligibility or satisfy policies privately?</p></div>
-          <div class="lens"><h3>Verification and<br>accountability</h3><p>How can others verify computations or outcomes without seeing private inputs?</p></div>
+          <div class="lens"><h3>Control and<br>authorization</h3><p>Who may act for a group or authorize computation?</p><p class="examples">Multi-user functional encryption; asynchronous threshold decryption; dead man's switches</p></div>
+          <div class="lens"><h3>Private participation<br>and authentication</h3><p>How can parties prove eligibility or satisfy policies privately?</p><p class="examples">Anonymous tokens</p></div>
+          <div class="lens"><h3>Verification and<br>accountability</h3><p>How can others verify results while protecting private inputs?</p><p class="examples">Streaming provers, recursive proofs, and proof aggregation</p></div>
         </div>
-        <div class="label" style="margin-top:12px">Cross-cutting challenges</div>
-        <div class="challenge-grid"><div>Trust assumptions and security guarantees</div><div>Robustness and availability</div><div>Computation, communication, and storage costs</div><div>Post-quantum security</div></div>
+        <div class="scope-line"><strong>Applications:</strong> privacy-preserving smart contracts; AI-based proof of useful work; multisignature governance wallets.</div>
+        <div class="scope-line"><strong>Challenges:</strong> trust assumptions; robustness and availability; resource costs; post-quantum security.</div>
         <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
       </div>
-      <aside class="notes"><p><strong>65 seconds.</strong> Collaborative systems may involve users, servers, committees and verifiers without a single trusted controller. The three questions describe complementary capabilities, not independent tracks. A single system may require all three. The talks raise cross-cutting questions about security assumptions, robustness under limited availability, resource costs and post-quantum security. Discuss which guarantees survive when mechanisms are combined; do not imply that the entire program is post-quantum secure.</p></aside>
+      <aside class="notes"><p><strong>100 seconds.</strong> These three lenses describe complementary capabilities, not independent tracks. Functional encryption controls what can be learned from encrypted data; asynchronous threshold fully homomorphic encryption (FHE) distributes decryption across parties. Dead man's switches address event-dependent actions. Anonymous tokens support private participation; streaming provers, recursive proofs and aggregation address efficient verification. The application contexts arise in today's program, not as a one-to-one mapping or a claim of an already integrated or deployed system. Ask which trust assumptions and guarantees survive when mechanisms are combined, how robustness and availability affect computation, communication and storage costs, and where post-quantum security matters. Suggested discussion prompt: How can these mechanisms be combined under compatible trust assumptions and practical resource constraints? Encourage discussion of deployment challenges and opportunities for collaboration.</p></aside>
     </section>
     <section>
       <div class="shell">
@@ -177,23 +187,6 @@
         <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
       </div>
       <aside class="notes"><p><strong>65 seconds.</strong> Introduce the three invited-talk topics and the six lightning-talk themes. Expand FHE as fully homomorphic encryption. Encore studies verifiable encrypted computation with aggregatable proofs. Note the representation of institutions in Asia, Europe and North America. Encourage connections between the presentations and the audience's own research.</p></aside>
-    </section>
-    <section>
-      <div class="shell">
-        <div class="eyebrow">Connecting primitives and systems</div>
-        <h2>Connecting Cryptographic Advances and Systems</h2>
-        <div class="connections">
-          <div><div class="label">Cryptographic mechanisms</div>
-            <div class="direction"><h3>Controlled computation and distributed trust</h3><p>Multi-user functional encryption; asynchronous threshold FHE</p></div>
-            <div class="direction"><h3>Private access and conditional actions</h3><p>Anonymous tokens; dead man's switch cryptography</p></div>
-            <div class="direction"><h3>Efficient verification</h3><p>Streaming provers, recursive proofs, and proof aggregation</p></div>
-          </div>
-          <div><div class="label">Application contexts</div><div class="applications"><div class="application">Privacy-preserving<br>smart contracts</div><div class="application">AI-based proof<br>of useful work</div><div class="application">Multisignature<br>governance wallets</div></div></div>
-        </div>
-        <div class="discussion"><strong>Suggested discussion prompt</strong>How can these mechanisms be combined under compatible trust assumptions and practical resource constraints?</div>
-        <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
-      </div>
-      <aside class="notes"><p><strong>75 seconds.</strong> Functional encryption controls what can be learned from encrypted data; asynchronous threshold FHE distributes decryption across parties. Anonymous tokens support private participation, whereas dead man's switch cryptography concerns conditional actions. Streaming provers, recursive proofs and proof aggregation address efficient verification. The applications on the right arise in today's program; they are not a one-to-one mapping to the mechanisms on the left. Discuss compatible trust assumptions, deployment challenges, practical costs and opportunities for collaboration without claiming an already integrated or deployed system.</p></aside>
     </section>
     <section>
       <div class="shell">
