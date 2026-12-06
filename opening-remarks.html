@@ -34,11 +34,13 @@
     .rule { width:78px; height:4px; background:var(--green); margin:23px 0; }
     .details { font-size:27px; line-height:1.4; }
     .presenter { font-size:21px; color:var(--muted); margin-top:24px; }
-    .question { font-size:32px; line-height:1.3; color:var(--dark); font-weight:650; margin-bottom:25px; }
+    .question { font-size:32px; line-height:1.3; color:var(--dark); font-weight:650; margin-bottom:17px; }
     .lenses { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-    .lens { border:1px solid var(--line); border-top:4px solid var(--green); padding:17px 20px; min-height:101px; }
-    .lens h3 { margin:0; font-size:26px; }
-    .challenge-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px 24px; font-size:23px; margin-top:10px; }
+    .lens { border:1px solid var(--line); border-top:4px solid var(--green); padding:13px 20px; min-height:101px; }
+    .lens h3 { margin:0 0 9px; font-size:26px; }
+    .lens p { font-size:22px; line-height:1.3; margin:0; }
+
+    .challenge-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px 24px; font-size:23px; margin-top:4px; }
     .challenge-grid div { border-left:3px solid var(--line); padding-left:14px; }
     .org-grid { display:grid; grid-template-columns: .88fr 1.45fr; gap:35px; }
     .org-name { font-size:25px; font-weight:700; line-height:1.2; }
@@ -112,12 +114,16 @@
         <h2>Motivation and Research Scope</h2>
         <div class="callout question">How can parties collaborate without concentrating trust, compromising privacy, or sacrificing verifiability?</div>
         <div class="label">Three complementary research lenses</div>
-        <div class="lenses"><div class="lens"><h3>Control and<br>authorization</h3></div><div class="lens"><h3>Private participation<br>and authentication</h3></div><div class="lens"><h3>Verification and<br>accountability</h3></div></div>
-        <div class="label" style="margin-top:25px">Cross-cutting challenges</div>
-        <div class="challenge-grid"><div>Trust-model composition</div><div>Interoperability and deployment</div><div>Security, efficiency, and scalability</div><div>Post-quantum migration</div></div>
+        <div class="lenses">
+          <div class="lens"><h3>Control and<br>authorization</h3><p>Who may act for a group or authorize computation?</p></div>
+          <div class="lens"><h3>Private participation<br>and authentication</h3><p>How can parties prove eligibility or satisfy policies privately?</p></div>
+          <div class="lens"><h3>Verification and<br>accountability</h3><p>How can others verify computations or outcomes without seeing private inputs?</p></div>
+        </div>
+        <div class="label" style="margin-top:12px">Cross-cutting challenges</div>
+        <div class="challenge-grid"><div>Trust assumptions and security guarantees</div><div>Robustness and availability</div><div>Computation, communication, and storage costs</div><div>Post-quantum security</div></div>
         <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
       </div>
-      <aside class="notes"><p><strong>65 seconds.</strong> Collaborative systems may involve users, servers, committees and verifiers without a single trusted controller. Cryptography supports authorization, private participation and verifiable outcomes. These are complementary capabilities, not independent tracks; a system may require all three. Discuss how trust assumptions and security guarantees carry over when mechanisms are combined.</p></aside>
+      <aside class="notes"><p><strong>65 seconds.</strong> Collaborative systems may involve users, servers, committees and verifiers without a single trusted controller. The three questions describe complementary capabilities, not independent tracks. A single system may require all three. The talks raise cross-cutting questions about security assumptions, robustness under limited availability, resource costs and post-quantum security. Discuss which guarantees survive when mechanisms are combined; do not imply that the entire program is post-quantum secure.</p></aside>
     </section>
     <section>
       <div class="shell">
@@ -159,7 +165,7 @@
         <div class="program-grid">
           <div><div class="label">Three invited talks</div>
             <div class="invited"><div class="name">Ky Nguyen</div><div class="aff">Sorbonne Université</div><div class="topic">Multi-user functional encryption</div></div>
-            <div class="invited"><div class="name">Russell W. F. Lai</div><div class="aff">Aalto University</div><div class="topic">Asynchronous threshold FHE</div></div>
+            <div class="invited"><div class="name">Russell W. F. Lai</div><div class="aff">Aalto University</div><div class="topic">Asynchronous threshold<br>fully homomorphic encryption (FHE)</div></div>
             <div class="invited"><div class="name">Youlong Ding</div><div class="aff">Hebrew University of Jerusalem</div><div class="topic">AI-based proof of useful work</div></div>
           </div>
           <div><div class="label">Six lightning talks</div>
@@ -170,24 +176,24 @@
         <div class="callout summary">Speakers from research institutions across <strong>Asia, Europe, and North America.</strong></div>
         <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
       </div>
-      <aside class="notes"><p><strong>65 seconds.</strong> Introduce the three invited-talk topics and the six lightning-talk themes. Note the representation of institutions in Asia, Europe and North America. Encourage connections between the presentations and the audience's own research.</p></aside>
+      <aside class="notes"><p><strong>65 seconds.</strong> Introduce the three invited-talk topics and the six lightning-talk themes. Expand FHE as fully homomorphic encryption. Encore studies verifiable encrypted computation with aggregatable proofs. Note the representation of institutions in Asia, Europe and North America. Encourage connections between the presentations and the audience's own research.</p></aside>
     </section>
     <section>
       <div class="shell">
         <div class="eyebrow">Connecting primitives and systems</div>
-        <h2>Research Themes and Practical Connections</h2>
+        <h2>Connecting Cryptographic Advances and Systems</h2>
         <div class="connections">
           <div><div class="label">Cryptographic mechanisms</div>
             <div class="direction"><h3>Controlled computation and distributed trust</h3><p>Multi-user functional encryption; asynchronous threshold FHE</p></div>
-            <div class="direction"><h3>Private and conditional participation</h3><p>Anonymous tokens; conditional cryptographic mechanisms</p></div>
-            <div class="direction"><h3>Efficient verification</h3><p>Succinct, recursive, and aggregatable proofs</p></div>
+            <div class="direction"><h3>Private access and conditional actions</h3><p>Anonymous tokens; dead man's switch cryptography</p></div>
+            <div class="direction"><h3>Efficient verification</h3><p>Streaming provers, recursive proofs, and proof aggregation</p></div>
           </div>
-          <div><div class="label">Application questions</div><div class="applications"><div class="application">Privacy-preserving<br>smart contracts</div><div class="application">AI-based proof<br>of useful work</div><div class="application">Multisignature<br>governance wallets</div></div></div>
+          <div><div class="label">Application contexts</div><div class="applications"><div class="application">Privacy-preserving<br>smart contracts</div><div class="application">AI-based proof<br>of useful work</div><div class="application">Multisignature<br>governance wallets</div></div></div>
         </div>
-        <div class="discussion"><strong>Suggested discussion theme</strong>Bridging cryptographic advances and decentralized systems: trust assumptions, deployment challenges, and opportunities for research collaboration.</div>
+        <div class="discussion"><strong>Suggested discussion prompt</strong>How can these mechanisms be combined under compatible trust assumptions and practical resource constraints?</div>
         <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
       </div>
-      <aside class="notes"><p><strong>75 seconds.</strong> Functional encryption controls what can be learned from encrypted data; asynchronous threshold FHE distributes decryption across parties. Anonymous tokens protect private participation, conditional mechanisms enable event-dependent actions, and succinct proofs support efficient verification. The applications on the right arise in today's program. These are research connections rather than claims that the separate constructions form an integrated system.</p></aside>
+      <aside class="notes"><p><strong>75 seconds.</strong> Functional encryption controls what can be learned from encrypted data; asynchronous threshold FHE distributes decryption across parties. Anonymous tokens support private participation, whereas dead man's switch cryptography concerns conditional actions. Streaming provers, recursive proofs and proof aggregation address efficient verification. The applications on the right arise in today's program; they are not a one-to-one mapping to the mechanisms on the left. Discuss compatible trust assumptions, deployment challenges, practical costs and opportunities for collaboration without claiming an already integrated or deployed system.</p></aside>
     </section>
     <section>
       <div class="shell">
