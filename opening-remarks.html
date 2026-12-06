@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WDSC 2026 | Opening Remarks</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+  <style>
+    :root { --green:#175744; --dark:#123d31; --ink:#202b27; --muted:#53645d; --line:#d6e2db; --paper:#f5f8f6; --tint:#eaf3ee; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#fff; color:var(--ink); font-family:"Helvetica Neue",Helvetica,Arial,sans-serif; }
+    .reveal { --r-background-color:#fff; --r-main-color:var(--ink); --r-heading-color:var(--dark); --r-main-font:"Helvetica Neue",Helvetica,Arial,sans-serif; --r-heading-font:var(--r-main-font); --r-main-font-size:26px; --r-heading-text-transform:none; --r-heading-font-weight:650; --r-link-color:var(--green); --r-link-color-hover:#27856a; font-size:26px; color:var(--ink); }
+    .reveal .slides > section { height:720px; padding:0; text-align:left; }
+    .shell { position:relative; display:flex; flex-direction:column; height:720px; padding:40px 60px 67px; border-top:8px solid var(--green); background:#fff; }
+    .reveal h1,.reveal h2,.reveal h3 { color:var(--dark); text-transform:none; font-family:inherit; font-weight:650; line-height:1.13; letter-spacing:-.025em; }
+    .reveal h1 { font-size:66px; margin:0 0 22px; }
+    .reveal h2 { font-size:43px; margin:0 0 24px; }
+    .reveal h3 { font-size:26px; margin:0 0 8px; }
+    .reveal p { margin:0 0 13px; line-height:1.35; }
+    .reveal ul { margin:0; padding-left:27px; display:block; }
+    .reveal li { line-height:1.28; margin:0 0 9px; }
+    .reveal li::marker { color:var(--green); }
+    .eyebrow { color:var(--green); font-size:17px; text-transform:uppercase; font-weight:700; letter-spacing:.11em; margin-bottom:15px; }
+    .label { color:var(--green); font-size:18px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; margin:0 0 12px; }
+    .muted { color:var(--muted); }
+    .small { font-size:21px; line-height:1.35; }
+    .footer { position:absolute; left:60px; right:60px; bottom:23px; border-top:1px solid var(--line); padding-top:12px; display:flex; justify-content:space-between; color:var(--muted); font-size:15px; }
+    .footer a { color:var(--muted); text-decoration:none; }
+    .callout { padding:17px 22px; border-left:4px solid var(--green); background:var(--tint); }
+    .title .shell { padding-top:65px; }
+    .mark { font-weight:750; font-size:28px; letter-spacing:.08em; color:var(--green); margin-bottom:29px; }
+    .subtitle { font-size:30px; color:var(--muted); }
+    .rule { width:78px; height:4px; background:var(--green); margin:23px 0; }
+    .details { font-size:27px; line-height:1.4; }
+    .presenter { font-size:21px; color:var(--muted); margin-top:24px; }
+    .question { font-size:32px; line-height:1.3; color:var(--dark); font-weight:650; margin-bottom:25px; }
+    .lenses { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .lens { border:1px solid var(--line); border-top:4px solid var(--green); padding:17px 20px; min-height:101px; }
+    .lens h3 { margin:0; font-size:26px; }
+    .challenge-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px 24px; font-size:23px; margin-top:10px; }
+    .challenge-grid div { border-left:3px solid var(--line); padding-left:14px; }
+    .org-grid { display:grid; grid-template-columns: .88fr 1.45fr; gap:35px; }
+    .org-name { font-size:25px; font-weight:700; line-height:1.2; }
+    .org-affiliation { color:var(--muted); font-size:20px; line-height:1.23; margin-top:3px; }
+    .organizer { margin-bottom:15px; }
+    .pc-grid { display:grid; grid-template-columns:1.14fr .86fr; column-gap:20px; row-gap:12px; padding:14px 18px; background:var(--paper); border:1px solid var(--line); }
+    .pc-name { font-weight:650; font-size:22px; line-height:1.15; }
+    .pc-aff { margin-top:3px; color:var(--muted); font-size:18px; line-height:1.2; }
+    .thanks { margin-top:18px; font-size:21px; line-height:1.32; }
+    .program-grid { display:grid; grid-template-columns:1.15fr 1fr; gap:38px; }
+    .invited { padding:9px 0 13px; border-bottom:1px solid var(--line); }
+    .invited .name { font-size:25px; font-weight:700; line-height:1.18; }
+    .invited .aff { margin-top:3px; font-size:20px; color:var(--muted); line-height:1.2; }
+    .invited .topic { margin-top:6px; font-size:24px; color:var(--dark); line-height:1.2; }
+    .lightning { font-size:24px; }
+    .summary { margin-top:21px; font-size:22px; line-height:1.3; }
+    .connections { display:grid; grid-template-columns:1.3fr .9fr; gap:30px; }
+    .direction { padding:13px 18px; margin-bottom:10px; background:var(--paper); border-left:4px solid var(--green); }
+    .direction h3 { font-size:24px; margin:0 0 5px; }
+    .direction p { font-size:21px; line-height:1.27; margin:0; }
+    .applications { padding:17px 22px; background:var(--tint); border:1px solid var(--line); }
+    .application { padding:13px 0; font-size:25px; line-height:1.25; font-weight:600; border-bottom:1px solid var(--line); }
+    .application:first-child { padding-top:0; }
+    .application:last-child { padding-bottom:0; border-bottom:0; }
+    .discussion { border:1px solid var(--line); padding:15px 20px; margin-top:14px; font-size:22px; line-height:1.32; }
+    .discussion strong { display:block; color:var(--green); font-size:20px; margin-bottom:5px; }
+    .housekeeping { display:grid; grid-template-columns:1.15fr 1fr; gap:34px; }
+    .schedule { border-top:1px solid var(--line); }
+    .slot { display:grid; grid-template-columns:155px 1fr; gap:14px; padding:13px 0; border-bottom:1px solid var(--line); }
+    .time { color:var(--dark); font-size:23px; font-weight:700; font-variant-numeric:tabular-nums; }
+    .activity { font-size:23px; font-weight:650; line-height:1.22; }
+    .location { font-size:19px; color:var(--muted); line-height:1.23; margin-top:4px; }
+    .timing { padding:15px 20px; background:var(--tint); border-left:4px solid var(--green); margin-bottom:13px; }
+    .timing strong { display:block; font-size:33px; color:var(--dark); line-height:1.16; margin-bottom:4px; }
+    .timing span { font-size:21px; line-height:1.24; }
+    .note { font-size:20px; line-height:1.33; color:var(--muted); margin-top:16px; }
+    .seminar-title { font-size:48px; color:var(--dark); font-weight:700; line-height:1.14; letter-spacing:-.027em; margin:11px 0 29px; }
+    .seminar-speaker { font-size:35px; font-weight:650; }
+    .seminar-aff { font-size:27px; color:var(--muted); margin-top:7px; }
+    .seminar-time { display:flex; gap:38px; align-items:center; margin-top:26px; font-size:27px; }
+    .seminar-time strong { color:var(--dark); font-size:33px; }
+    .seminar-host { font-size:23px; color:var(--muted); line-height:1.3; margin-top:21px; }
+    .closing { margin-top:23px; font-size:25px; font-weight:650; color:var(--green); }
+    .reveal .progress { color:var(--green); height:4px; }
+    .reveal .slide-number { color:var(--muted); background:transparent; font-size:13px; }
+    /* Static fallback: the deck remains readable/printable if the CDN is unavailable. */
+    html:not(.reveal-ready) .reveal,html:not(.reveal-ready) .reveal .slides { position:static; width:auto; height:auto; margin:0; padding:0; transform:none; overflow:visible; }
+    html:not(.reveal-ready) .reveal .slides > section { position:relative; display:block; visibility:visible; opacity:1; width:1280px; max-width:none; height:720px; margin:20px auto; }
+    html:not(.reveal-ready) .notes { display:none!important; }
+    @media print { html:not(.reveal-ready) .reveal .slides > section { margin:0; break-after:page; } }
+  </style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+    <section class="title">
+      <div class="shell">
+        <div class="mark">WDSC 2026</div>
+        <h1>Workshop on Decentralized<br>Secure Collaboration</h1>
+        <p class="subtitle">An affiliated workshop of ASIACRYPT 2026</p>
+        <div class="rule"></div>
+        <div class="details"><strong>December 7, 2026</strong><br>The Hong Kong Polytechnic University<br>Room DE307, Wing DE</div>
+        <div class="presenter">Yingfei Yan · On behalf of the WDSC 2026 organizers</div>
+        <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
+      </div>
+      <aside class="notes"><p><strong>30 seconds.</strong> Thank Sherman for the welcome, and welcome everyone to PolyU. Briefly introduce the workshop motivation, technical program and practical arrangements.</p></aside>
+    </section>
+    <section>
+      <div class="shell">
+        <div class="eyebrow">Workshop motivation</div>
+        <h2>Motivation and Research Scope</h2>
+        <div class="callout question">How can parties collaborate without concentrating trust, compromising privacy, or sacrificing verifiability?</div>
+        <div class="label">Three complementary research lenses</div>
+        <div class="lenses"><div class="lens"><h3>Control and<br>authorization</h3></div><div class="lens"><h3>Private participation<br>and authentication</h3></div><div class="lens"><h3>Verification and<br>accountability</h3></div></div>
+        <div class="label" style="margin-top:25px">Cross-cutting challenges</div>
+        <div class="challenge-grid"><div>Trust-model composition</div><div>Interoperability and deployment</div><div>Security, efficiency, and scalability</div><div>Post-quantum migration</div></div>
+        <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
+      </div>
+      <aside class="notes"><p><strong>65 seconds.</strong> Collaborative systems may involve users, servers, committees and verifiers without a single trusted controller. Cryptography supports authorization, private participation and verifiable outcomes. These are complementary capabilities, not independent tracks; a system may require all three. Discuss how trust assumptions and security guarantees carry over when mechanisms are combined.</p></aside>
+    </section>
+    <section>
+      <div class="shell">
+        <div class="eyebrow">Organization</div>
+        <h2>Organization and Acknowledgments</h2>
+        <div class="org-grid">
+          <div>
+            <div class="label">Workshop organizers</div>
+            <div class="organizer"><div class="org-name">Sherman S. M. Chow</div><div class="org-affiliation">The Chinese University of Hong Kong</div></div>
+            <div class="organizer"><div class="org-name">Shang Gao</div><div class="org-affiliation">The Hong Kong Polytechnic University</div></div>
+            <div class="organizer"><div class="org-name">Harry W. H. Wong</div><div class="org-affiliation">National Yang Ming Chiao Tung University</div></div>
+            <div class="organizer"><div class="org-name">Yingfei Yan</div><div class="org-affiliation">Université Clermont Auvergne</div></div>
+          </div>
+          <div>
+            <div class="label">Program committee</div>
+            <div class="pc-grid">
+              <div><div class="pc-name">Osama Allabwani</div><div class="pc-aff">Université Clermont Auvergne and <span style="white-space:nowrap">Be-Ys</span></div></div>
+              <div><div class="pc-name">Ziyi Guan</div><div class="pc-aff">MIT and NYU</div></div>
+              <div><div class="pc-name">Yu Guo</div><div class="pc-aff">SECBIT Labs</div></div>
+              <div><div class="pc-name">Jiayi Kang</div><div class="pc-aff">Monash University</div></div>
+              <div><div class="pc-name">Chuanwei Lin</div><div class="pc-aff">University of Luxembourg</div></div>
+              <div><div class="pc-name">Ky Nguyen</div><div class="pc-aff">Sorbonne Université</div></div>
+              <div><div class="pc-name">Charles Olivier-Anclin</div><div class="pc-aff">Université Clermont Auvergne</div></div>
+              <div><div class="pc-name">Baocang Wang</div><div class="pc-aff">Xidian University</div></div>
+              <div><div class="pc-name">Stella Wohnig</div><div class="pc-aff">University of Luxembourg</div></div>
+              <div><div class="pc-name">Yongjun Zhao</div><div class="pc-aff">CUHK alumnus</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="callout thanks"><strong>Thank you</strong> to the program committee, speakers, contributors, participants, ASIACRYPT organizers, and the PolyU local arrangements team.</div>
+        <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
+      </div>
+      <aside class="notes"><p><strong>45 seconds.</strong> Acknowledge the workshop organizers and thank the program committee for their contributions. Thank the speakers and participants, and the ASIACRYPT organizers and local arrangements team. No need to read all names aloud.</p></aside>
+    </section>
+    <section>
+      <div class="shell">
+        <div class="eyebrow">Technical program</div>
+        <h2>Today's Technical Program</h2>
+        <div class="program-grid">
+          <div><div class="label">Three invited talks</div>
+            <div class="invited"><div class="name">Ky Nguyen</div><div class="aff">Sorbonne Université</div><div class="topic">Multi-user functional encryption</div></div>
+            <div class="invited"><div class="name">Russell W. F. Lai</div><div class="aff">Aalto University</div><div class="topic">Asynchronous threshold FHE</div></div>
+            <div class="invited"><div class="name">Youlong Ding</div><div class="aff">Hebrew University of Jerusalem</div><div class="topic">AI-based proof of useful work</div></div>
+          </div>
+          <div><div class="label">Six lightning talks</div>
+            <ul class="lightning"><li>Anonymous tokens</li><li>Dead man's switch cryptography</li><li>Lattice-based SNARKs</li><li>Recursive proofs</li><li>Aggregatable FHE-over-SNARK</li><li>Multisignature governance wallets</li></ul>
+            <p class="small" style="margin-top:18px"><strong>Followed by a moderated discussion</strong> and opportunities for research networking.</p>
+          </div>
+        </div>
+        <div class="callout summary">Speakers from research institutions across <strong>Asia, Europe, and North America.</strong></div>
+        <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
+      </div>
+      <aside class="notes"><p><strong>65 seconds.</strong> Introduce the three invited-talk topics and the six lightning-talk themes. Note the representation of institutions in Asia, Europe and North America. Encourage connections between the presentations and the audience's own research.</p></aside>
+    </section>
+    <section>
+      <div class="shell">
+        <div class="eyebrow">Connecting primitives and systems</div>
+        <h2>Research Themes and Practical Connections</h2>
+        <div class="connections">
+          <div><div class="label">Cryptographic mechanisms</div>
+            <div class="direction"><h3>Controlled computation and distributed trust</h3><p>Multi-user functional encryption; asynchronous threshold FHE</p></div>
+            <div class="direction"><h3>Private and conditional participation</h3><p>Anonymous tokens; conditional cryptographic mechanisms</p></div>
+            <div class="direction"><h3>Efficient verification</h3><p>Succinct, recursive, and aggregatable proofs</p></div>
+          </div>
+          <div><div class="label">Application questions</div><div class="applications"><div class="application">Privacy-preserving<br>smart contracts</div><div class="application">AI-based proof<br>of useful work</div><div class="application">Multisignature<br>governance wallets</div></div></div>
+        </div>
+        <div class="discussion"><strong>Suggested discussion theme</strong>Bridging cryptographic advances and decentralized systems: trust assumptions, deployment challenges, and opportunities for research collaboration.</div>
+        <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
+      </div>
+      <aside class="notes"><p><strong>75 seconds.</strong> Functional encryption controls what can be learned from encrypted data; asynchronous threshold FHE distributes decryption across parties. Anonymous tokens protect private participation, conditional mechanisms enable event-dependent actions, and succinct proofs support efficient verification. The applications on the right arise in today's program. These are research connections rather than claims that the separate constructions form an integrated system.</p></aside>
+    </section>
+    <section>
+      <div class="shell">
+        <div class="eyebrow">Practical information · All times HKT</div>
+        <h2>Housekeeping and Schedule</h2>
+        <div class="housekeeping">
+          <div><div class="label">Today's schedule</div><div class="schedule">
+            <div class="slot"><div class="time">09:00-13:00</div><div><div class="activity">WDSC technical program</div><div class="location">Room DE307</div></div></div>
+            <div class="slot"><div class="time">10:30-11:00</div><div><div class="activity">Coffee break</div><div class="location">3/F, Wing DE</div></div></div>
+            <div class="slot"><div class="time">12:30-14:00</div><div><div class="activity">Shared workshop lunch</div><div class="location">Ju Yin House, 4/F, Communal Building</div></div></div>
+            <div class="slot"><div class="time">15:30-16:00</div><div><div class="activity">Shared afternoon coffee break</div><div class="location">3/F, Wing DE</div></div></div>
+          </div></div>
+          <div><div class="label">Presentation arrangements</div>
+            <div class="timing"><strong>35 + 5 minutes</strong><span>Invited talks: presentation + Q&amp;A</span></div>
+            <div class="timing"><strong>10 minutes</strong><span>Lightning talks: no separate Q&amp;A</span></div>
+            <p class="small">Please observe your allocated time. Continue scientific discussions during the moderated discussion and over lunch.</p>
+            <p class="note">The website provides the complete program, campus maps, Wi-Fi and other practical information.</p>
+          </div>
+        </div>
+        <p class="note">Please follow the organizers' instructions regarding lunch after the workshop concludes.</p>
+        <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
+      </div>
+      <aside class="notes"><p><strong>65 seconds.</strong> Remind speakers of the allocated times. Morning coffee is on this floor. The shared lunch window starts at 12:30; follow the workshop organizers' instructions after the closing remarks. The afternoon break is shared, not part of the WDSC technical program. Refer participants to the website for practical information.</p></aside>
+    </section>
+    <section>
+      <div class="shell">
+        <div class="eyebrow">Following WDSC 2026</div>
+        <h2>Post-workshop Research Seminar</h2>
+        <div class="seminar-title">IT-WORKS: Information-Theoretic<br>Security With One Reusable Key</div>
+        <div class="seminar-speaker">Prof. Yevgeniy Dodis</div>
+        <div class="seminar-aff">New York University</div>
+        <div class="callout seminar-time"><strong>14:00-14:45</strong><span>Room DE307 · Same venue</span></div>
+        <div class="seminar-host">Hosted by the Research Centre for Blockchain Technology at The Hong Kong Polytechnic University.</div>
+        <div class="closing">Welcome to WDSC, and enjoy the discussions!</div>
+        <footer class="footer"><span>WDSC 2026 · Opening Remarks</span><a href="https://wdsc2026.github.io/">wdsc2026.github.io</a></footer>
+      </div>
+      <aside class="notes"><p><strong>35 seconds.</strong> Announce the separate afternoon seminar by Yevgeniy Dodis, hosted by PolyU's Research Centre for Blockchain Technology in this room from 14:00 to 14:45. Thank everyone again, encourage scientific exchange and new collaborations, and proceed to the first invited talk.</p></aside>
+    </section>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+<script>
+  if (typeof Reveal !== 'undefined') {
+    document.documentElement.classList.add('reveal-ready');
+    Reveal.initialize({
+      width: 1280, height: 720, margin: 0.04,
+      slideNumber: true, plugins: typeof RevealNotes !== 'undefined' ? [RevealNotes] : [],
+      center: false, controls: true, controlsTutorial: false, progress: true,
+      hash: true, keyboard: true, overview: true, touch: true,
+      transition: 'none', backgroundTransition: 'none', autoSlide: 0, loop: false
+    }).catch(function () { document.documentElement.classList.remove('reveal-ready'); });
+  }
+</script>
+</body>
+</html>
