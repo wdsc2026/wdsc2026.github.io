@@ -38,3 +38,5 @@
 #timetable, .section-schedule [id] { scroll-margin-top: 88px; }
 
 #lightning-talks .talk-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .65rem; }
+
+#closing-remarks { align-items: baseline; }
