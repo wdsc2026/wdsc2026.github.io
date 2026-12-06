@@ -36,3 +36,5 @@
 @media print{.event-actions,.skip-link{display:none!important;}.event-section{padding:.3rem 0;}.event-table th,.event-table td{padding:.2rem .4rem;}.event-table tr{break-inside:avoid;}.event-map{max-width:600px;}.page-home .minimal-intro,.page-program .page-hero,.page-attend .page-hero,.page-speakers .page-hero{background:#fff!important;color:#000!important;min-height:0;padding:20px 0;}.event-at-a-glance p,.page-program .page-date,.page-attend .page-date,.page-speakers .page-date{color:#000!important;}}
 
 #timetable, .section-schedule [id] { scroll-margin-top: 88px; }
+
+#lightning-talks .talk-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .65rem; }
